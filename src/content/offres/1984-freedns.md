@@ -32,10 +32,10 @@ statut: "active"
 vedette: false
 ordre: 892
 verifieLe: 2026-11-16
-verificationAutomatiqueLe: 2026-11-23
-verificationNote: "Vérification automatique incomplète (fetch failed) ; statut éditorial conservé."
-verificationEtat: "inconclusive"
-verificationCode: "controle_bloque"
+verificationAutomatiqueLe: 2026-11-30
+verificationNote: "Site officiel momentanément indisponible (HTTP 404) ; statut éditorial conservé jusqu’à confirmation."
+verificationEtat: "controle_requis"
+verificationCode: "site_indisponible"
 verificationEchecsConsecutifs: 1
 ---
 

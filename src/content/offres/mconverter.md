@@ -27,11 +27,11 @@ statut: "a_verifier"
 vedette: false
 ordre: 1045
 verifieLe: '2026-08-22'
-verificationAutomatiqueLe: 2026-11-23
-verificationNote: "La source tarifaire reste indisponible (HTTP 404) après 11 contrôles consécutifs ; contrôle éditorial requis."
+verificationAutomatiqueLe: 2026-11-30
+verificationNote: "La source tarifaire reste indisponible (HTTP 404) après 12 contrôles consécutifs ; contrôle éditorial requis."
 verificationEtat: "controle_requis"
 verificationCode: "source_indisponible"
-verificationEchecsConsecutifs: 11
+verificationEchecsConsecutifs: 12
 ---
 
 MConverter couvre de nombreux formats et permet de traiter plusieurs fichiers à la fois.

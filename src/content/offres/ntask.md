@@ -30,11 +30,11 @@ statut: "active"
 vedette: false
 ordre: 995
 verifieLe: 2026-10-26
-verificationAutomatiqueLe: 2026-11-23
+verificationAutomatiqueLe: 2026-11-30
 verificationNote: "Vérification automatique incomplète (HTTP 504) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 4
+verificationEchecsConsecutifs: 5
 ---
 
 nTask Basic couvre gratuitement l’organisation quotidienne d’une petite équipe avec tâches, réunions, temps et suivi des problèmes. Les vues de pilotage projet plus avancées passent sur les offres payantes.

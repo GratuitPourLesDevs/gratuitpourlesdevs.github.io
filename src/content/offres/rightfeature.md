@@ -27,15 +27,15 @@ initiales: RF
 carteRequise: false
 depassementFacture: false
 permanent: true
-statut: "active"
+statut: "a_verifier"
 vedette: false
 ordre: 346
 verifieLe: 2026-11-16
-verificationAutomatiqueLe: 2026-11-23
-verificationNote: "La source tarifaire est momentanément indisponible (HTTP 404) ; statut éditorial conservé jusqu’à confirmation."
+verificationAutomatiqueLe: 2026-11-30
+verificationNote: "La source tarifaire reste indisponible (HTTP 404) après 2 contrôles consécutifs ; contrôle éditorial requis."
 verificationEtat: "controle_requis"
 verificationCode: "source_indisponible"
-verificationEchecsConsecutifs: 1
+verificationEchecsConsecutifs: 2
 ---
 
 RightFeature aide un développeur ou une très petite équipe à centraliser les demandes et à les transformer en roadmap. Le Free Tier est surtout adapté à un produit unique.

@@ -31,12 +31,12 @@ permanent: true
 statut: "active"
 vedette: false
 ordre: 1118
-verifieLe: 2026-10-12
-verificationAutomatiqueLe: 2026-11-23
-verificationNote: "Source accessible, mais aucune mention explicite de gratuité détectée ; statut éditorial conservé pour contrôle manuel."
-verificationEtat: "controle_requis"
-verificationCode: "gratuit_non_detecte"
-verificationEchecsConsecutifs: 6
+verifieLe: 2026-11-30
+verificationAutomatiqueLe: 2026-11-30
+verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
+verificationEtat: "confirmee"
+verificationCode: "gratuit_detecte"
+verificationEchecsConsecutifs: 0
 ---
 
 Android Studio est l’environnement de référence pour créer des applications Android. L’IDE lui-même ne facture pas l’usage et réunit l’édition, l’émulation, le débogage, le profiling et le build Gradle dans une seule chaîne de développement.
