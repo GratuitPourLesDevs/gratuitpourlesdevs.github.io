@@ -49,7 +49,7 @@ statut: "active"
 vedette: false
 ordre: 80
 verifieLe: 2026-11-30
-verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
+verificationNote: "Vérification automatique incomplète (HTTP 402) ; statut éditorial conservé."
 historique:
   - date: 2026-08-17
     type: correction
@@ -64,10 +64,10 @@ historique:
         apres: 1 scan gratuit au total
         note: La carte tarifaire indique explicitement « One-time full AWS waste scan » et les rescans automatisés sont réservés aux plans payants.
     source: https://www.parsivex.com/pricing
-verificationAutomatiqueLe: 2026-11-30
-verificationEtat: "confirmee"
-verificationCode: "gratuit_detecte"
-verificationEchecsConsecutifs: 0
+verificationAutomatiqueLe: 2026-12-15
+verificationEtat: "inconclusive"
+verificationCode: "controle_bloque"
+verificationEchecsConsecutifs: 1
 ---
 
 Parsivex analyse un compte AWS pour repérer des sources potentielles de gaspillage de coûts et fournir une estimation du montant mensuel concerné. Le plan Free Scan permet d’effectuer un diagnostic complet et multi-région d’un compte AWS sans carte bancaire, avec un résumé du nombre de findings et leur répartition par catégorie. Il s’agit toutefois d’un scan ponctuel : les rescans automatisés, la liste détaillée des ressources concernées, les scripts de remédiation et les alertes nécessitent une formule payante.

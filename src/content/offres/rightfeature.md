@@ -31,11 +31,11 @@ statut: "a_verifier"
 vedette: false
 ordre: 346
 verifieLe: 2026-11-16
-verificationAutomatiqueLe: 2026-11-30
-verificationNote: "La source tarifaire reste indisponible (HTTP 404) après 2 contrôles consécutifs ; contrôle éditorial requis."
+verificationAutomatiqueLe: 2026-12-15
+verificationNote: "La source tarifaire reste indisponible (HTTP 404) après 3 contrôles consécutifs ; contrôle éditorial requis."
 verificationEtat: "controle_requis"
 verificationCode: "source_indisponible"
-verificationEchecsConsecutifs: 2
+verificationEchecsConsecutifs: 3
 ---
 
 RightFeature aide un développeur ou une très petite équipe à centraliser les demandes et à les transformer en roadmap. Le Free Tier est surtout adapté à un produit unique.

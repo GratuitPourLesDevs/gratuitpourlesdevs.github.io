@@ -28,12 +28,12 @@ permanent: true
 statut: "active"
 vedette: false
 ordre: 1102
-verifieLe: 2026-11-23
-verificationAutomatiqueLe: 2026-11-30
-verificationNote: "Vérification automatique incomplète (fetch failed) ; statut éditorial conservé."
-verificationEtat: "inconclusive"
-verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 1
+verifieLe: 2026-12-15
+verificationAutomatiqueLe: 2026-12-15
+verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
+verificationEtat: "confirmee"
+verificationCode: "gratuit_detecte"
+verificationEchecsConsecutifs: 0
 ---
 
 GeoKeo convient à un prototype qui doit convertir une adresse en coordonnées, retrouver une adresse depuis un point GPS ou valider une recherche internationale. Les 2 500 requêtes quotidiennes permettent de tester puis d’exploiter un petit service sans carte bancaire, tandis que les restrictions par IP ou domaine réduisent le risque de fuite de clé. Une solution plus capacitaire devient nécessaire lorsque le trafic dépasse le quota journalier ou exige un débit continu au-delà de son renouvellement à minuit UTC.

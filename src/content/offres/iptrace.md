@@ -26,11 +26,11 @@ statut: "active"
 vedette: false
 ordre: 193
 verifieLe: 2026-11-30
-verificationAutomatiqueLe: 2026-11-30
-verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
-verificationEtat: "confirmee"
-verificationCode: "gratuit_detecte"
-verificationEchecsConsecutifs: 0
+verificationAutomatiqueLe: 2026-12-15
+verificationNote: "Vérification automatique incomplète (délai dépassé) ; statut éditorial conservé."
+verificationEtat: "inconclusive"
+verificationCode: "controle_bloque"
+verificationEchecsConsecutifs: 1
 ---
 
 IPTrace vise une intégration simple de la géolocalisation IP et des données ASN. Avec 50 000 appels mensuels, son free tier couvre déjà un petit service actif ou plusieurs prototypes.

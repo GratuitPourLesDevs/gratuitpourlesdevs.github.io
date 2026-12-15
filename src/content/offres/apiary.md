@@ -35,11 +35,11 @@ statut: "active"
 vedette: false
 ordre: 1121
 verifieLe: 2026-11-30
-verificationAutomatiqueLe: 2026-11-30
-verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
-verificationEtat: "confirmee"
-verificationCode: "gratuit_detecte"
-verificationEchecsConsecutifs: 0
+verificationAutomatiqueLe: 2026-12-15
+verificationNote: "Vérification automatique incomplète (HTTP 403) ; statut éditorial conservé."
+verificationEtat: "inconclusive"
+verificationCode: "controle_bloque"
+verificationEchecsConsecutifs: 1
 ---
 
 Apiary permet de concevoir un contrat d’API en collaboration puis de disposer immédiatement d’une documentation et d’un mock server. Le plan gratuit reste intéressant pour les API publiques et les petites équipes.

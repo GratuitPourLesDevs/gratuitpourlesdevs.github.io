@@ -30,11 +30,11 @@ statut: "active"
 vedette: false
 ordre: 1129
 verifieLe: '2026-08-25'
-verificationAutomatiqueLe: 2026-11-30
+verificationAutomatiqueLe: 2026-12-15
 verificationNote: "Vérification automatique incomplète (HTTP 403) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 12
+verificationEchecsConsecutifs: 13
 ---
 
 Codeground combine exécution de code, environnements de données et partage sans installation. Le cœur du playground est immédiatement accessible, tandis que l’IA et les espaces persistants introduisent des limites de compte.

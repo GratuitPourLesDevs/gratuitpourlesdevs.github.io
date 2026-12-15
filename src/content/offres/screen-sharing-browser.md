@@ -29,11 +29,11 @@ statut: "active"
 vedette: false
 ordre: 317
 verifieLe: 2026-11-30
-verificationAutomatiqueLe: 2026-11-30
-verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
-verificationEtat: "confirmee"
-verificationCode: "gratuit_detecte"
-verificationEchecsConsecutifs: 0
+verificationAutomatiqueLe: 2026-12-15
+verificationNote: "Source accessible, mais aucune mention explicite de gratuité détectée ; statut éditorial conservé pour contrôle manuel."
+verificationEtat: "controle_requis"
+verificationCode: "gratuit_non_detecte"
+verificationEchecsConsecutifs: 1
 ---
 
 Screen Sharing via Browser permet de montrer rapidement son écran à un collègue ou à un client sans imposer l’installation d’un logiciel. C’est pratique pour une démonstration, un dépannage ou une revue rapide.

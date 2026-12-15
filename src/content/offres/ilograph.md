@@ -32,11 +32,11 @@ statut: "a_verifier"
 vedette: false
 ordre: 984
 verifieLe: '2026-08-22'
-verificationAutomatiqueLe: 2026-11-30
-verificationNote: "La source tarifaire reste indisponible (HTTP 404) après 12 contrôles consécutifs ; contrôle éditorial requis."
+verificationAutomatiqueLe: 2026-12-15
+verificationNote: "La source tarifaire reste indisponible (HTTP 404) après 13 contrôles consécutifs ; contrôle éditorial requis."
 verificationEtat: "controle_requis"
 verificationCode: "source_indisponible"
-verificationEchecsConsecutifs: 12
+verificationEchecsConsecutifs: 13
 ---
 
 Ilograph est conçu pour explorer une infrastructure selon plusieurs angles plutôt que comme un dessin figé. Le niveau gratuit permet de créer autant de diagrammes que nécessaire, mais le partage privé est réservé aux offres supérieures.

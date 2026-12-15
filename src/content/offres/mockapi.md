@@ -37,11 +37,11 @@ statut: "active"
 vedette: false
 ordre: 207
 verifieLe: 2026-08-18
-verificationAutomatiqueLe: 2026-11-30
+verificationAutomatiqueLe: 2026-12-15
 verificationNote: "Source accessible, mais aucune mention explicite de gratuité détectée ; statut éditorial conservé pour contrôle manuel."
 verificationEtat: "controle_requis"
 verificationCode: "gratuit_non_detecte"
-verificationEchecsConsecutifs: 12
+verificationEchecsConsecutifs: 13
 ---
 
 MockAPI permet de mettre en place rapidement des endpoints REST factices avec génération de données et relations simples. Le quota gratuit est petit mais suffisant pour un prototype frontend ou un exercice pédagogique.

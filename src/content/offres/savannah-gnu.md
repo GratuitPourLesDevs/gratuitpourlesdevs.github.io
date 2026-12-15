@@ -41,12 +41,12 @@ permanent: true
 statut: "active"
 vedette: false
 ordre: 90
-verifieLe: 2026-11-23
-verificationAutomatiqueLe: 2026-11-30
-verificationNote: "Vérification automatique incomplète (fetch failed) ; statut éditorial conservé."
-verificationEtat: "inconclusive"
-verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 1
+verifieLe: 2026-12-15
+verificationAutomatiqueLe: 2026-12-15
+verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
+verificationEtat: "confirmee"
+verificationCode: "gratuit_detecte"
+verificationEchecsConsecutifs: 0
 ---
 
 GNU Savannah fournit une infrastructure de développement collaborative pour les logiciels appartenant au projet GNU : dépôts de code, suivi de bugs et tâches, listes de diffusion et autres outils historiques du développement libre. Il ne s’agit pas d’une forge gratuite généraliste : l’admission du projet et sa conformité aux principes du logiciel libre font partie intégrante de l’offre.

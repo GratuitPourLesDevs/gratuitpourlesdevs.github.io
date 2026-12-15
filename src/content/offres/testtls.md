@@ -29,11 +29,11 @@ statut: "active"
 vedette: false
 ordre: 479
 verifieLe: 2026-10-19
-verificationAutomatiqueLe: 2026-11-30
+verificationAutomatiqueLe: 2026-12-15
 verificationNote: "Vérification automatique incomplète (HTTP 502) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 6
+verificationEchecsConsecutifs: 7
 ---
 
 TestTLS.com est référencé avec les limites gratuites vérifiées le 2026-08-19.

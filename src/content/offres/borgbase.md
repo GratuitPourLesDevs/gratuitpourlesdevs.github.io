@@ -27,11 +27,11 @@ statut: "a_verifier"
 vedette: false
 ordre: 1022
 verifieLe: '2026-08-22'
-verificationAutomatiqueLe: 2026-11-30
-verificationNote: "La source tarifaire reste indisponible (HTTP 404) après 12 contrôles consécutifs ; contrôle éditorial requis."
+verificationAutomatiqueLe: 2026-12-15
+verificationNote: "La source tarifaire reste indisponible (HTTP 404) après 13 contrôles consécutifs ; contrôle éditorial requis."
 verificationEtat: "controle_requis"
 verificationCode: "source_indisponible"
-verificationEchecsConsecutifs: 12
+verificationEchecsConsecutifs: 13
 ---
 
 BorgBase simplifie les sauvegardes hors site pour les utilisateurs de BorgBackup et borgmatic.

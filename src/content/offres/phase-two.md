@@ -36,11 +36,11 @@ statut: "a_verifier"
 vedette: false
 ordre: 500
 verifieLe: '2026-08-19'
-verificationAutomatiqueLe: 2026-11-30
-verificationNote: "La source tarifaire reste indisponible (HTTP 404) après 12 contrôles consécutifs ; contrôle éditorial requis."
+verificationAutomatiqueLe: 2026-12-15
+verificationNote: "La source tarifaire reste indisponible (HTTP 404) après 13 contrôles consécutifs ; contrôle éditorial requis."
 verificationEtat: "controle_requis"
 verificationCode: "source_indisponible"
-verificationEchecsConsecutifs: 12
+verificationEchecsConsecutifs: 13
 ---
 
 Phase Two est référencé avec les limites gratuites vérifiées le 2026-08-19.

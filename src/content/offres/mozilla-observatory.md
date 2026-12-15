@@ -30,11 +30,11 @@ statut: "active"
 vedette: false
 ordre: 468
 verifieLe: '2026-08-19'
-verificationAutomatiqueLe: 2026-11-30
+verificationAutomatiqueLe: 2026-12-15
 verificationNote: "Source accessible, mais aucune mention explicite de gratuité détectée ; statut éditorial conservé pour contrôle manuel."
 verificationEtat: "controle_requis"
 verificationCode: "gratuit_non_detecte"
-verificationEchecsConsecutifs: 12
+verificationEchecsConsecutifs: 13
 ---
 
 MDN HTTP Observatory est référencé avec les limites gratuites vérifiées le 2026-08-19.

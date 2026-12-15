@@ -34,11 +34,11 @@ statut: "active"
 vedette: false
 ordre: 474
 verifieLe: 2026-11-09
-verificationAutomatiqueLe: 2026-11-30
+verificationAutomatiqueLe: 2026-12-15
 verificationNote: "Vérification automatique incomplète (HTTP 530) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 3
+verificationEchecsConsecutifs: 4
 ---
 
 SikkerKey est référencé avec les limites gratuites vérifiées le 2026-08-19.
