@@ -25,11 +25,11 @@ statut: "active"
 vedette: false
 ordre: 1031
 verifieLe: 2026-10-26
-verificationAutomatiqueLe: 2026-12-15
+verificationAutomatiqueLe: 2026-12-21
 verificationNote: "Vérification automatique incomplète (HTTP 403) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 6
+verificationEchecsConsecutifs: 7
 ---
 
 FreeTools.site rassemble de nombreux utilitaires de conversion et manipulation de fichiers accessibles directement en ligne.

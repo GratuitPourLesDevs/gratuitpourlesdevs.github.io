@@ -34,11 +34,11 @@ statut: "active"
 vedette: false
 ordre: 229
 verifieLe: 2026-11-30
-verificationAutomatiqueLe: 2026-12-15
+verificationAutomatiqueLe: 2026-12-21
 verificationNote: "Vérification automatique incomplète (HTTP 503) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 1
+verificationEchecsConsecutifs: 2
 ---
 
 RequestBin est utile pour comprendre exactement ce qu’un fournisseur de webhook envoie à votre application. La version actuelle vit dans Pipedream et permet de capturer puis inspecter rapidement les requêtes HTTP sans préparer un serveur de test.

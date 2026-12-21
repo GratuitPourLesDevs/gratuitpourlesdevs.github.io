@@ -35,10 +35,10 @@ statut: "a_verifier"
 vedette: false
 ordre: 361
 verifieLe: '2026-08-18'
-verificationAutomatiqueLe: 2026-12-15
-verificationNote: "Vérification automatique incomplète (HTTP 503) ; statut éditorial conservé."
-verificationEtat: "inconclusive"
-verificationCode: "controle_bloque"
+verificationAutomatiqueLe: 2026-12-21
+verificationNote: "Source accessible, mais aucune mention explicite de gratuité détectée ; statut éditorial conservé pour contrôle manuel."
+verificationEtat: "controle_requis"
+verificationCode: "gratuit_non_detecte"
 verificationEchecsConsecutifs: 1
 ---
 

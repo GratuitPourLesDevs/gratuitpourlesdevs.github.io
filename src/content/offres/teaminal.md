@@ -30,11 +30,11 @@ statut: "active"
 vedette: false
 ordre: 1006
 verifieLe: 2026-10-26
-verificationAutomatiqueLe: 2026-12-15
+verificationAutomatiqueLe: 2026-12-21
 verificationNote: "Vérification automatique incomplète (fetch failed) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 6
+verificationEchecsConsecutifs: 7
 ---
 
 Teaminal regroupe les rituels agiles des équipes distantes dans un même espace. Le plan gratuit est généreux jusqu’à quinze personnes et ne limite ni les équipes ni les intégrations.

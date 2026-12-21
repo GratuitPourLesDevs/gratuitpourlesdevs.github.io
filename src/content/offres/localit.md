@@ -32,11 +32,11 @@ statut: "active"
 vedette: false
 ordre: 557
 verifieLe: 2026-11-30
-verificationAutomatiqueLe: 2026-12-15
+verificationAutomatiqueLe: 2026-12-21
 verificationNote: "Vérification automatique incomplète (fetch failed) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 1
+verificationEchecsConsecutifs: 2
 ---
 
 Localit réunit dans une même interface les traductions manuelles, l’assistance IA et la synchronisation avec GitHub, GitLab ou Bitbucket. Le Free est assez concret pour un petit produit ou un prototype avec deux utilisateurs, 500 clés partagées entre les projets, 100 Mo de stockage et 10 000 tokens d’AI Assistant chaque mois. Les fonctionnalités de collaboration plus poussées sont réservées aux formules supérieures.

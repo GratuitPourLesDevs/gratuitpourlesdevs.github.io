@@ -28,11 +28,11 @@ statut: "active"
 vedette: false
 ordre: 988
 verifieLe: 2026-11-30
-verificationAutomatiqueLe: 2026-12-15
+verificationAutomatiqueLe: 2026-12-21
 verificationNote: "Vérification automatique incomplète (HTTP 403) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 1
+verificationEchecsConsecutifs: 2
 ---
 
 Kanban Tool conserve un plan gratuit très simple pour binômes ou usages personnels. Ses deux boards et deux utilisateurs suffisent pour tester un flux Kanban sans fichiers.

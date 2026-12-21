@@ -25,11 +25,11 @@ statut: "a_verifier"
 vedette: false
 ordre: 737
 verifieLe: 2026-10-12
-verificationAutomatiqueLe: 2026-12-15
-verificationNote: "La source tarifaire reste indisponible (HTTP 404) après 8 contrôles consécutifs ; contrôle éditorial requis."
+verificationAutomatiqueLe: 2026-12-21
+verificationNote: "La source tarifaire reste indisponible (HTTP 404) après 9 contrôles consécutifs ; contrôle éditorial requis."
 verificationEtat: "controle_requis"
 verificationCode: "source_indisponible"
-verificationEchecsConsecutifs: 8
+verificationEchecsConsecutifs: 9
 ---
 
 Everything Fonts regroupe plusieurs utilitaires typographiques accessibles depuis le navigateur. Il est pratique pour générer un kit @font-face, convertir des formats ou optimiser une police sans installer d’outil local. Le niveau gratuit reste surtout adapté aux petits fichiers à cause des plafonds d’upload.

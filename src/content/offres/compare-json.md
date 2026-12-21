@@ -20,11 +20,11 @@ statut: "active"
 vedette: false
 ordre: 154
 verifieLe: 2026-11-02
-verificationAutomatiqueLe: 2026-12-15
+verificationAutomatiqueLe: 2026-12-21
 verificationNote: "Vérification automatique incomplète (fetch failed) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 5
+verificationEchecsConsecutifs: 6
 ---
 
 Compare JSON compare la structure des objets plutôt que leur simple représentation textuelle. Comme le traitement principal est local au navigateur, il n’y a pas de quota SaaS à consommer ni de JSON envoyé au serveur pour le diff.

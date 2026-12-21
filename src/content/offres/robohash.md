@@ -29,11 +29,11 @@ statut: "active"
 vedette: false
 ordre: 230
 verifieLe: 2026-11-30
-verificationAutomatiqueLe: 2026-12-15
-verificationNote: "Vérification automatique incomplète (HTTP 502) ; statut éditorial conservé."
+verificationAutomatiqueLe: 2026-12-21
+verificationNote: "Vérification automatique incomplète (HTTP 403) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 1
+verificationEchecsConsecutifs: 2
 ---
 
 RoboHash permet de générer immédiatement un avatar stable à partir d’un identifiant utilisateur, d’un e-mail ou d’une autre chaîne. C’est une petite brique très pratique pour les prototypes qui ont besoin d’avatars uniques sans stockage d’images.

@@ -38,11 +38,11 @@ statut: "active"
 vedette: false
 ordre: 354
 verifieLe: 2026-11-30
-verificationAutomatiqueLe: 2026-12-15
+verificationAutomatiqueLe: 2026-12-21
 verificationNote: "Source accessible, mais aucune mention explicite de gratuité détectée ; statut éditorial conservé pour contrôle manuel."
 verificationEtat: "controle_requis"
 verificationCode: "gratuit_non_detecte"
-verificationEchecsConsecutifs: 1
+verificationEchecsConsecutifs: 2
 ---
 
 Solo permet de générer rapidement un site simple sans gérer de CMS ni d’hébergement. Il est surtout adapté à une présence web légère ; la question du domaine personnalisé mérite d’être vérifiée avant de bâtir une offre professionnelle dessus.

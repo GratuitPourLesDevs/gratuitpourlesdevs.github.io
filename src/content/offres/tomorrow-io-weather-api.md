@@ -21,11 +21,11 @@ statut: "active"
 vedette: false
 ordre: 244
 verifieLe: 2026-08-18
-verificationAutomatiqueLe: 2026-12-15
+verificationAutomatiqueLe: 2026-12-21
 verificationNote: "Vérification automatique incomplète (HTTP 403) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 13
+verificationEchecsConsecutifs: 14
 ---
 
 Tomorrow.io donne accès à une API météo exploitable pour un prototype ou une petite application, avec des limites simultanées quotidiennes, horaires et par seconde qu’il faut respecter côté cache et orchestration.
