@@ -24,11 +24,11 @@ statut: "active"
 vedette: false
 ordre: 719
 verifieLe: 2026-12-15
-verificationAutomatiqueLe: 2026-12-21
+verificationAutomatiqueLe: 2026-12-28
 verificationNote: "Source accessible, mais aucune mention explicite de gratuité détectée ; statut éditorial conservé pour contrôle manuel."
 verificationEtat: "controle_requis"
 verificationCode: "gratuit_non_detecte"
-verificationEchecsConsecutifs: 1
+verificationEchecsConsecutifs: 2
 ---
 
 TrashMail crée des adresses jetables qui transfèrent les messages vers une vraie boîte puis expirent automatiquement. Ce fonctionnement permet d’utiliser une adresse différente pour un site ou un test sans exposer l’adresse principale et sans devoir revenir supprimer manuellement l’alias plus tard. Le service est historiquement proposé avec un niveau gratuit, mais les quotas précis, le nombre d’alias et les règles d’expiration actuelles ne sont pas suffisamment vérifiés pour ce lot ; la fiche reste donc « à vérifier ».

@@ -35,11 +35,11 @@ statut: "active"
 vedette: false
 ordre: 133
 verifieLe: 2026-11-23
-verificationAutomatiqueLe: 2026-12-21
+verificationAutomatiqueLe: 2026-12-28
 verificationNote: "Vérification automatique incomplète (HTTP 403) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 3
+verificationEchecsConsecutifs: 4
 ---
 
 CatchDoms centralise des domaines expirés, en enchère ou proches de leur suppression et les enrichit avec des indicateurs SEO. Le plan gratuit reste utilisable après l’essai Pro, mais il est principalement orienté consultation : l’accès programmatique REST et MCP n’est pas un avantage gratuit permanent.

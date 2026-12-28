@@ -21,11 +21,11 @@ statut: "active"
 vedette: false
 ordre: 245
 verifieLe: 2026-12-21
-verificationAutomatiqueLe: 2026-12-21
-verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
-verificationEtat: "confirmee"
-verificationCode: "gratuit_detecte"
-verificationEchecsConsecutifs: 0
+verificationAutomatiqueLe: 2026-12-28
+verificationNote: "Source accessible, mais aucune mention explicite de gratuité détectée ; statut éditorial conservé pour contrôle manuel."
+verificationEtat: "controle_requis"
+verificationCode: "gratuit_non_detecte"
+verificationEchecsConsecutifs: 1
 ---
 
 Treblle ajoute une couche d’observabilité spécialisée API sans changer le comportement du service surveillé. Son quota gratuit est assez large pour suivre une API de développement ou un petit service en production.

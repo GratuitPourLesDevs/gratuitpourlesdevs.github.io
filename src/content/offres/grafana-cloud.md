@@ -18,8 +18,8 @@ permanent: true
 statut: "active"
 vedette: true
 ordre: 1
-verifieLe: 2026-12-21
-verificationAutomatiqueLe: 2026-12-21
+verifieLe: 2026-12-28
+verificationAutomatiqueLe: 2026-12-28
 verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
 verificationEtat: "confirmee"
 verificationCode: "gratuit_detecte"

@@ -31,11 +31,11 @@ statut: "active"
 vedette: false
 ordre: 373
 verifieLe: 2026-12-15
-verificationAutomatiqueLe: 2026-12-21
+verificationAutomatiqueLe: 2026-12-28
 verificationNote: "Vérification automatique incomplète (fetch failed) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 1
+verificationEchecsConsecutifs: 2
 ---
 
 DeepScan recherche des erreurs d’exécution et problèmes de qualité dans les projets JavaScript et TypeScript. Le gratuit reste réservé aux projets publics.

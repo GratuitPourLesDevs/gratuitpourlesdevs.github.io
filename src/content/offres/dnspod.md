@@ -31,11 +31,11 @@ statut: "active"
 vedette: false
 ordre: 896
 verifieLe: 2026-12-21
-verificationAutomatiqueLe: 2026-12-21
-verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
-verificationEtat: "confirmee"
-verificationCode: "gratuit_detecte"
-verificationEchecsConsecutifs: 0
+verificationAutomatiqueLe: 2026-12-28
+verificationNote: "Vérification automatique incomplète (délai dépassé) ; statut éditorial conservé."
+verificationEtat: "inconclusive"
+verificationCode: "controle_bloque"
+verificationEchecsConsecutifs: 1
 ---
 
 DNSPod est intéressant lorsqu’on veut un DNS autoritatif gratuit avec une vraie API et des fonctions de routage plus riches qu’un simple gestionnaire d’enregistrements. Le plan Free ne limite ni le nombre d’enregistrements ni les sous-domaines, et permet déjà des opérations en masse ainsi que du routage selon certaines zones géographiques. Cela convient bien à un projet qui doit automatiser ses DNS ou tester une stratégie de répartition simple. Les plans payants restent nécessaires pour un TTL plus agressif, des SLA et des options de routage ou de protection plus poussées.

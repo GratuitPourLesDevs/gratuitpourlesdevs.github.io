@@ -30,9 +30,9 @@ permanent: true
 statut: "active"
 vedette: false
 ordre: 185
-verifieLe: 2026-12-21
+verifieLe: 2026-12-28
 verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
-verificationAutomatiqueLe: 2026-12-21
+verificationAutomatiqueLe: 2026-12-28
 verificationEtat: "confirmee"
 verificationCode: "gratuit_detecte"
 verificationEchecsConsecutifs: 0

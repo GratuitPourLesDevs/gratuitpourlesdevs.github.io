@@ -24,11 +24,11 @@ statut: "active"
 vedette: false
 ordre: 739
 verifieLe: "2026-08-20"
-verificationAutomatiqueLe: 2026-12-21
+verificationAutomatiqueLe: 2026-12-28
 verificationNote: "Vérification automatique incomplète (HTTP 403) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 2
+verificationEchecsConsecutifs: 3
 ---
 
 Font Squirrel facilite la recherche de polices gratuites adaptées à un projet professionnel en mettant l’accent sur les licences commerciales. Le site propose également des informations de licence et, lorsque cela est permis, des Webfont Kits pour simplifier l’intégration dans un site.

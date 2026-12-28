@@ -36,11 +36,11 @@ statut: "a_verifier"
 vedette: false
 ordre: 500
 verifieLe: '2026-08-19'
-verificationAutomatiqueLe: 2026-12-21
+verificationAutomatiqueLe: 2026-12-28
 verificationNote: "Vérification automatique incomplète (HTTP 403) ; statut éditorial conservé."
 verificationEtat: "inconclusive"
 verificationCode: "controle_bloque"
-verificationEchecsConsecutifs: 1
+verificationEchecsConsecutifs: 2
 ---
 
 Phase Two est référencé avec les limites gratuites vérifiées le 2026-08-19.

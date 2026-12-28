@@ -29,15 +29,15 @@ initiales: ZT
 carteRequise: false
 depassementFacture: false
 permanent: true
-statut: "a_verifier"
+statut: "active"
 vedette: false
 ordre: 347
-verifieLe: '2026-08-18'
-verificationAutomatiqueLe: 2026-12-21
-verificationNote: "La source tarifaire reste indisponible (HTTP 404) après 14 contrôles consécutifs ; contrôle éditorial requis."
-verificationEtat: "controle_requis"
-verificationCode: "source_indisponible"
-verificationEchecsConsecutifs: 14
+verifieLe: 2026-12-28
+verificationAutomatiqueLe: 2026-12-28
+verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
+verificationEtat: "confirmee"
+verificationCode: "gratuit_detecte"
+verificationEchecsConsecutifs: 0
 ---
 
 Zeitio combine suivi du temps et facturation avec un Free Tier adapté au freelance qui gère seulement quelques clients et projets actifs.

@@ -26,15 +26,15 @@ initiales: F
 carteRequise: false
 depassementFacture: false
 permanent: true
-statut: "a_verifier"
+statut: "active"
 vedette: false
 ordre: 745
-verifieLe: 2026-10-05
-verificationAutomatiqueLe: 2026-12-21
-verificationNote: "La source tarifaire reste indisponible (HTTP 404) après 9 contrôles consécutifs ; contrôle éditorial requis."
-verificationEtat: "controle_requis"
-verificationCode: "source_indisponible"
-verificationEchecsConsecutifs: 9
+verifieLe: 2026-12-28
+verificationAutomatiqueLe: 2026-12-28
+verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
+verificationEtat: "confirmee"
+verificationCode: "gratuit_detecte"
+verificationEchecsConsecutifs: 0
 ---
 
 FabForm — Backend de formulaires avec automatisations et intégrations pour développeurs. Free : formulaires, réponses et questions illimités. Les limites et conditions ci-dessus reflètent l’offre vérifiée le 20 août 2026 et privilégient les informations actuellement publiées par le service.

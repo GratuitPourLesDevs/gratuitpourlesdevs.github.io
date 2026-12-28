@@ -20,11 +20,11 @@ statut: "active"
 vedette: false
 ordre: 625
 verifieLe: "2026-08-19"
-verificationAutomatiqueLe: 2026-12-21
+verificationAutomatiqueLe: 2026-12-28
 verificationNote: "Source accessible, mais aucune mention explicite de gratuité détectée ; statut éditorial conservé pour contrôle manuel."
 verificationEtat: "controle_requis"
 verificationCode: "gratuit_non_detecte"
-verificationEchecsConsecutifs: 1
+verificationEchecsConsecutifs: 2
 ---
 
 SupaGuard exécute des scénarios synthétiques dans un navigateur et des contrôles API afin de détecter une régression avant les utilisateurs. Le plan Hacker offre un volume intéressant — mille checks navigateur et vingt mille checks API par mois — avec trois régions et trente jours de rétention ; certaines promesses historiques comme le self-healing complet ne sont plus attribuées au niveau gratuit.

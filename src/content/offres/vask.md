@@ -41,11 +41,11 @@ statut: "active"
 vedette: false
 ordre: 541
 verifieLe: 2026-11-30
-verificationAutomatiqueLe: 2026-12-21
+verificationAutomatiqueLe: 2026-12-28
 verificationNote: "Source accessible, mais aucune mention explicite de gratuité détectée ; statut éditorial conservé pour contrôle manuel."
 verificationEtat: "controle_requis"
 verificationCode: "gratuit_non_detecte"
-verificationEchecsConsecutifs: 2
+verificationEchecsConsecutifs: 3
 ---
 
 Vask est référencé avec les limites gratuites vérifiées le 19 août 2026.

@@ -30,11 +30,11 @@ statut: "active"
 vedette: false
 ordre: 792
 verifieLe: 2026-12-21
-verificationAutomatiqueLe: 2026-12-21
-verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
-verificationEtat: "confirmee"
-verificationCode: "gratuit_detecte"
-verificationEchecsConsecutifs: 0
+verificationAutomatiqueLe: 2026-12-28
+verificationNote: "La source tarifaire est momentanément indisponible (HTTP 404) ; statut éditorial conservé jusqu’à confirmation."
+verificationEtat: "controle_requis"
+verificationCode: "source_indisponible"
+verificationEchecsConsecutifs: 1
 ---
 
 Portkey — AI Gateway et observabilité pour applications GenAI, avec 10 000 logs enregistrés par mois sur le plan Developer gratuit.

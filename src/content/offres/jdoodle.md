@@ -34,11 +34,11 @@ statut: "active"
 vedette: false
 ordre: 1134
 verifieLe: 2026-12-21
-verificationAutomatiqueLe: 2026-12-21
-verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
-verificationEtat: "confirmee"
-verificationCode: "gratuit_detecte"
-verificationEchecsConsecutifs: 0
+verificationAutomatiqueLe: 2026-12-28
+verificationNote: "Vérification automatique incomplète (HTTP 403) ; statut éditorial conservé."
+verificationEtat: "inconclusive"
+verificationCode: "controle_bloque"
+verificationEchecsConsecutifs: 1
 ---
 
 JDoodle permet aussi bien de tester rapidement un extrait de code que d’intégrer de l’exécution distante via API. Les quotas actuels sont nettement plus précis que les anciennes descriptions circulant en ligne, notamment pour l’API.

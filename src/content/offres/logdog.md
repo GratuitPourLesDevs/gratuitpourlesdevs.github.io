@@ -33,11 +33,11 @@ statut: "active"
 vedette: false
 ordre: 543
 verifieLe: 2026-12-21
-verificationAutomatiqueLe: 2026-12-21
-verificationNote: "Source tarifaire accessible et mention d’une formule gratuite détectée."
-verificationEtat: "confirmee"
-verificationCode: "gratuit_detecte"
-verificationEchecsConsecutifs: 0
+verificationAutomatiqueLe: 2026-12-28
+verificationNote: "Vérification automatique incomplète (fetch failed) ; statut éditorial conservé."
+verificationEtat: "inconclusive"
+verificationCode: "controle_bloque"
+verificationEchecsConsecutifs: 1
 ---
 
 LogDog est référencé avec les limites gratuites vérifiées le 19 août 2026.
